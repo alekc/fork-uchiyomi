@@ -18,4 +18,4 @@ This fork's `main` is [AngeloSha/uchiyomi](https://github.com/AngeloSha/uchiyomi
 | --- | --- | --- | --- |
 | Accept empty chunked bodies with no Content-Type | `fix/issue-525-empty-chunked-body` | [#526](https://github.com/AngeloSha/uchiyomi/pull/526) | open |
 | Release date per chapter in the preview list | `feat/preview-chapter-dates` | [#528](https://github.com/AngeloSha/uchiyomi/pull/528) | open |
-| Preferred and blocked groups in the Add to library dialog | `feat/issue-531-addlib-group-prefs` | [#531](https://github.com/AngeloSha/uchiyomi/issues/531) | PR not opened yet |
+| Preferred and blocked groups in the Add to library dialog | `feat/issue-531-addlib-group-prefs` | [#532](https://github.com/AngeloSha/uchiyomi/pull/532) (issue [#531](https://github.com/AngeloSha/uchiyomi/issues/531)) | open |
